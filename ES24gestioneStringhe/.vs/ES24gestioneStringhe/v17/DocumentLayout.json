@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\n.mo.4068\\Downloads\\ES24gestioneStringhe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEAB37B-8870-4C0A-9E4D-620C5DE99A8B}|ES24gestioneStringhe\\ES24gestioneStringhe.csproj|c:\\users\\n.mo.4068\\downloads\\es24gestionestringhe\\es24gestionestringhe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEAB37B-8870-4C0A-9E4D-620C5DE99A8B}|ES24gestioneStringhe\\ES24gestioneStringhe.csproj|solutionrelative:es24gestionestringhe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\n.mo.4068\\Downloads\\ES24gestioneStringhe\\ES24gestioneStringhe\\Program.cs",
+              "RelativeDocumentMoniker": "ES24gestioneStringhe\\Program.cs",
+              "ToolTip": "C:\\Users\\n.mo.4068\\Downloads\\ES24gestioneStringhe\\ES24gestioneStringhe\\Program.cs",
+              "RelativeToolTip": "ES24gestioneStringhe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAjwAsAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:40:22.907Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

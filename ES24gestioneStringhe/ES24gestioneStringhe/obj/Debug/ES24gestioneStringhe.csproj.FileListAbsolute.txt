@@ -1,0 +1,21 @@
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\bin\Debug\ES24gestioneStringhe.exe.config
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\bin\Debug\ES24gestioneStringhe.exe
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\bin\Debug\ES24gestioneStringhe.pdb
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.AssemblyReference.cache
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.SuggestedBindingRedirects.cache
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.CoreCompileInputs.cache
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.exe
+C:\Users\n.mo.4068\Desktop\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.pdb
+C:\Users\macpr\OneDrive\Desktop\Nicolò Mo\Scuola\3 superiore Vallauri (a.s. 2025-2026)\Informatica\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.AssemblyReference.cache
+C:\Users\macpr\OneDrive\Desktop\Nicolò Mo\Scuola\3 superiore Vallauri (a.s. 2025-2026)\Informatica\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.exe.config
+C:\Users\macpr\OneDrive\Desktop\Nicolò Mo\Scuola\3 superiore Vallauri (a.s. 2025-2026)\Informatica\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.CoreCompileInputs.cache
+C:\Users\macpr\OneDrive\Desktop\Nicolò Mo\Scuola\3 superiore Vallauri (a.s. 2025-2026)\Informatica\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.exe
+C:\Users\macpr\OneDrive\Desktop\Nicolò Mo\Scuola\3 superiore Vallauri (a.s. 2025-2026)\Informatica\C#\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.pdb
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\bin\Debug\ES24gestioneStringhe.exe.config
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\bin\Debug\ES24gestioneStringhe.exe
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\bin\Debug\ES24gestioneStringhe.pdb
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.AssemblyReference.cache
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.csproj.CoreCompileInputs.cache
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.exe
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.pdb
+C:\Users\n.mo.4068\Downloads\ES24gestioneStringhe\ES24gestioneStringhe\obj\Debug\ES24gestioneStringhe.exe.config
